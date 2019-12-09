@@ -36,7 +36,8 @@ C# | Bahasa pemrograman game
 Adobe Illustrator | Assets editor + maker
 Github | tempat menaruh kodingan dan asset
 
-**Link Game:** [Drive Google](https://drive.google.com/drive/folders/19wQoq1Q-GPBk8AAlUvGbdfqbqfbvmN-7)
+**Link Game:** [Drive Google](https://drive.google.com/drive/folders/19wQoq1Q-GPBk8AAlUvGbdfqbqfbvmN-7?usp=sharing)
+
 
 **Link Gameplay video:** [youtube](https://www.youtube.com/watch?v=Z-uF-Av7mTY&feature=youtu.be)
 
